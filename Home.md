@@ -5,8 +5,20 @@ Related project: libusb -- https://github.com/libusb/libusb/wiki
 For cross platform HID device, libusb project recommends hidapi. 
 https://github.com/libusb/hidapi
 
-HIDAPI has a good Python binding cython-hidapi. 
+Python binding for HIDAPI cython-hidapi. 
 https://github.com/trezor/cython-hidapi
 
-Related project for HID device, but it is for Windows only.
-https://github.com/rene-aguirre/pywinusb
+Java wrapper 1
+https://github.com/gary-rowe/hid4java
+
+Java wrapper 2
+https://github.com/nyholku/purejavahidapi
+
+QT wrapper for HIDAPI
+https://github.com/simonmeaden/qhidapi
+
+Ruby binding
+https://rubygems.org/gems/hidapi/
+
+C++ wrapper
+https://github.com/sensics/HIDAPIpp
