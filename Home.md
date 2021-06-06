@@ -22,3 +22,6 @@ https://rubygems.org/gems/hidapi/
 
 C++ wrapper
 https://github.com/sensics/HIDAPIpp
+
+.NET wrapper
+https://github.com/alexgubanow/hidapiw
