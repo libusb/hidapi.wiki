@@ -28,3 +28,9 @@ https://github.com/alexgubanow/hidapiw
 
 *WIP* Kotlin Native wrapper
 https://git.sr.ht/~z3ntu/kotlin-native-hidapi
+
+hidapitester command line tool based on HIDAPI
+https://github.com/todbot/hidapitester
+
+hidpytoy: GUI tool based on HIDAPI
+https://github.com/todbot/hidpytoy
