@@ -1,8 +1,8 @@
-Welcome to the hidapi wiki!
+Welcome to the HIDAPI wiki!
 
 Related project: libusb -- https://github.com/libusb/libusb/wiki
 
-For cross platform HID device, libusb project recommends hidapi. 
+For cross platform HID device, libusb project recommends HIDAPI. 
 https://github.com/libusb/hidapi
 
 Python binding for HIDAPI cython-hidapi. 
@@ -29,7 +29,7 @@ https://github.com/alexgubanow/hidapiw
 *WIP* Kotlin Native wrapper
 https://git.sr.ht/~z3ntu/kotlin-native-hidapi
 
-hidapitester command line tool based on HIDAPI
+**hidapitester** command line tool based on HIDAPI
 https://github.com/todbot/hidapitester
 
 hidpytoy: GUI tool based on HIDAPI
