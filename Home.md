@@ -4,7 +4,7 @@ For cross platform communication with HID devices, *libusb* project recommends [
 
 # HIDAPI versioning
 
-HIDAPI follows (at least tries to) the [Semantic Versioning](https://semver.org/) sceme. Even though we're still at version _*0*.x.y_ - we're doing our best to keep beckward compatibility across releases.
+HIDAPI follows (at least tries to) the [Semantic Versioning](https://semver.org/) scheme. Even though we're still at version _*0*.x.y_ - we're doing our best to keep backward compatibility across releases.
 
 # Various related projects and repositories
 
