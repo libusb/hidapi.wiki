@@ -14,11 +14,8 @@ https://github.com/libusb/libusb/wiki
 Python binding for HIDAPI cython-hidapi --
 https://github.com/trezor/cython-hidapi
 
-Java wrapper 1 --
+Java wrapper  --
 https://github.com/gary-rowe/hid4java
-
-Java wrapper 2 --
-https://github.com/nyholku/purejavahidapi
 
 QT wrapper for HIDAPI --
 https://github.com/simonmeaden/qhidapi
