@@ -37,3 +37,6 @@ https://github.com/todbot/hidapitester
 
 hidpytoy: GUI tool based on HIDAPI --
 https://github.com/todbot/hidpytoy
+
+Free Pascal bindings for HIDAPI --
+https://github.com/dioannidis/HIDAPI.pas
