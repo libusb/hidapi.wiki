@@ -1,4 +1,4 @@
-Welcome to the HIDAPI wiki!
+# Welcome to the HIDAPI wiki!
 
 For cross platform communication with HID devices, *libusb* project recommends [HIDAPI](https://github.com/libusb/hidapi).
 
