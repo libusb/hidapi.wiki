@@ -40,3 +40,8 @@ https://github.com/todbot/hidpytoy
 
 Free Pascal bindings for HIDAPI --
 https://github.com/dioannidis/HIDAPI.pas
+
+# FAQ
+
+How to use hidapi with unrooted Android devices
+* https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
