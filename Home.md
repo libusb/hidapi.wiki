@@ -31,6 +31,7 @@ https://github.com/sensics/HIDAPIpp
 
 .NET wrapper --
 https://github.com/badcel/HidApi.Net.git
+and
 https://github.com/alexgubanow/hidapiw
 
 *WIP* Kotlin Native wrapper --
