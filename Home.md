@@ -14,6 +14,9 @@ https://github.com/libusb/libusb/wiki
 Python binding for HIDAPI cython-hidapi --
 https://github.com/trezor/cython-hidapi
 
+Rust wrapper --
+https://github.com/ruabmbua/hidapi-rs
+
 Java wrapper  --
 https://github.com/gary-rowe/hid4java
 
@@ -27,6 +30,7 @@ C++ wrapper --
 https://github.com/sensics/HIDAPIpp
 
 .NET wrapper --
+https://github.com/badcel/HidApi.Net.git
 https://github.com/alexgubanow/hidapiw
 
 *WIP* Kotlin Native wrapper --
