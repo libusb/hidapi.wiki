@@ -14,10 +14,13 @@ https://github.com/libusb/libusb/wiki
 Python binding for HIDAPI cython-hidapi --
 https://github.com/trezor/cython-hidapi
 
-Rust wrapper --
+nodejs binding --
 https://github.com/ruabmbua/hidapi-rs
 
-Java wrapper  --
+Rust binding --
+https://github.com/ruabmbua/hidapi-rs
+
+Java binding  --
 https://github.com/gary-rowe/hid4java
 
 QT wrapper for HIDAPI --
@@ -29,12 +32,12 @@ https://rubygems.org/gems/hidapi/
 C++ wrapper --
 https://github.com/sensics/HIDAPIpp
 
-.NET wrapper --
+.NET binding --
 https://github.com/badcel/HidApi.Net.git
 and
 https://github.com/alexgubanow/hidapiw
 
-*WIP* Kotlin Native wrapper --
+*WIP* Kotlin Native binding --
 https://git.sr.ht/~z3ntu/kotlin-native-hidapi
 
 **hidapitester** command line tool based on HIDAPI --
