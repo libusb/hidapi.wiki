@@ -15,7 +15,7 @@ Python binding for HIDAPI cython-hidapi --
 https://github.com/trezor/cython-hidapi
 
 nodejs binding --
-https://github.com/ruabmbua/hidapi-rs
+https://github.com/node-hid/node-hid.git
 
 Rust binding --
 https://github.com/ruabmbua/hidapi-rs
