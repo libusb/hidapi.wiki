@@ -64,3 +64,9 @@ Windows HID Transport
 https://learn.microsoft.com/en-us/windows-hardware/drivers/hid/hid-transports
 
 https://github.com/MicrosoftDocs/windows-driver-docs/blob/staging/windows-driver-docs-pr/hid/hid-transports.md
+
+Linux HID transport and hidraw
+
+https://github.com/torvalds/linux/blob/master/Documentation/hid/hid-transport.rst
+
+https://github.com/torvalds/linux/blob/master/Documentation/hid/hidraw.rst
