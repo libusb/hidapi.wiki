@@ -56,3 +56,11 @@ hidapi is not thread-safe in general. How to use hidapi in multithreaded applica
 
 How to use hidapi with unrooted Android devices
 * https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
+
+# Links to platform specific HID information
+
+Windows HID Transport
+
+https://learn.microsoft.com/en-us/windows-hardware/drivers/hid/hid-transports
+
+https://github.com/MicrosoftDocs/windows-driver-docs/blob/staging/windows-driver-docs-pr/hid/hid-transports.md
