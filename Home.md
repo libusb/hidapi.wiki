@@ -11,6 +11,18 @@ HIDAPI follows (at least tries to) the [Semantic Versioning](https://semver.org/
 **libusb** --
 https://github.com/libusb/libusb/wiki
 
+Original version of hidapi --
+https://github.com/signal11/hidapi
+
+hidapi fork with an hid report parser based on the above old version of hidapi --
+https://github.com/supercollider/hidapi
+
+**hidapitester** command line tool based on HIDAPI --
+https://github.com/todbot/hidapitester
+
+hidpytoy: GUI tool based on HIDAPI --
+https://github.com/todbot/hidpytoy
+
 Python binding for HIDAPI cython-hidapi --
 https://github.com/trezor/cython-hidapi
 
@@ -40,14 +52,11 @@ https://github.com/alexgubanow/hidapiw
 *WIP* Kotlin Native binding --
 https://git.sr.ht/~z3ntu/kotlin-native-hidapi
 
-**hidapitester** command line tool based on HIDAPI --
-https://github.com/todbot/hidapitester
-
-hidpytoy: GUI tool based on HIDAPI --
-https://github.com/todbot/hidpytoy
-
 Free Pascal bindings for HIDAPI --
 https://github.com/dioannidis/HIDAPI.pas
+
+Erlang binding (requires a fork version of hidapi) --
+https://github.com/tonyrog/hid
 
 # FAQ
 
