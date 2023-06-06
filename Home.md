@@ -49,6 +49,9 @@ https://github.com/badcel/HidApi.Net.git
 and
 https://github.com/alexgubanow/hidapiw
 
+Go binding --
+https://github.com/sstallion/go-hid
+
 *WIP* Kotlin Native binding --
 https://git.sr.ht/~z3ntu/kotlin-native-hidapi
 
