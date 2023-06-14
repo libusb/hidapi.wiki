@@ -32,6 +32,9 @@ https://github.com/node-hid/node-hid.git
 Rust binding --
 https://github.com/ruabmbua/hidapi-rs
 
+Single header C++23 wrapper --
+https://github.com/acdemiralp/hid.hpp
+
 Java binding  --
 https://github.com/gary-rowe/hid4java
 
