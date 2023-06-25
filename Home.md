@@ -72,6 +72,11 @@ hidapi is not thread-safe in general. How to use hidapi in multithreaded applica
 How to use hidapi with unrooted Android devices
 * https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
 
+HIDAPI Windows backend limitation
+* https://github.com/libusb/hidapi/discussions/255#discussioncomment-529198
+
+WinAPI requires that the buffer passed to WriteFile (underlying implementation of hid_write) is large-enugh to hold the largest report (the size of larger report is reported by WinAPI as well, and used by hidapi). And, apparently, it doesn't return how many actual bytes are sent to the device.
+
 # Links to platform specific HID information
 
 Windows HID Transport
