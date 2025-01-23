@@ -67,7 +67,7 @@ https://github.com/tonyrog/hid
 # FAQ
 
 hidapi is not thread-safe in general. How to use hidapi in multithreaded application?
-* https://github.com/libusb/hidapi/wiki/Multi%E2%80%90threading-Notes
+* [Multi‐threading Notes](https://github.com/libusb/hidapi/wiki/Multi%E2%80%90threading-Notes)
 
 How to use hidapi with unrooted Android devices
 * https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
