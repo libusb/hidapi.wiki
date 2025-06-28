@@ -31,8 +31,7 @@ Even though it is perfectly safe to have a separate thread to handle a specific 
 
 NOTE: it is almost impossible to use `hid_read` in real-world scenarios and handle some of the errors/corner cases correctly, until [#146](https://github.com/libusb/hidapi/issues/146) is implemented (see [#133](https://github.com/libusb/hidapi/issues/133)), but for simplicity in this document `hid_read` would most likey imply the usage of `hid_read_timeout` instead.
 
-Many projects successfully using one thread for `hid_read` and another thread for all other device functions. That is the only way of using HIDAPI device in such manner, and it works fine *most of the time*.
+Before v0.15.0 many projects where successfully using one thread for `hid_read` and another thread for all other device functions. See [previous description](https://github.com/libusb/hidapi/wiki/Multi%E2%80%90threading-Notes/7a77c9d38b24b56414251bee8902127fb95f482d#hid_read) for potential problems with this on older versions of HIDAPI.
 
-The problem starts for backends that implement `hid_error`. In case of an error, the internal error string buffer (which later used by `hid_error`) can be concurently accessed from different threads causing undefined behavior. An [attemt](https://github.com/libusb/hidapi/pull/688) was made to reference this issue, but not yet accepted as a solution.
+Since v0.15.0 such scenario/usage is perfectly safe for as long as only `hid_read`/`hid_read_timeout` and `hid_read_error` are the only functions to be used from a dedicated thread. `hid_error` is no longer affected by `hid_read` and should not be used concurently to other device functions. `hid_read_error` on the other hand is specifically designed to be used in the same thread as `hid_read`.
 
-So as of this moment (v0.14.0), it is strictly safe to have a separate thread for `hid_read` only when using libusb backend of HIDAPI as it is the only backend that doesn't have `hid_error` implemented.
