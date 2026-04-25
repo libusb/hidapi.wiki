@@ -77,6 +77,14 @@ HIDAPI Windows backend limitation
 
 WinAPI requires that the buffer passed to WriteFile (underlying implementation of hid_write) is large-enugh to hold the largest report (the size of larger report is reported by WinAPI as well, and used by hidapi). And, apparently, it doesn't return how many actual bytes are sent to the device.
 
+How to build hidapi under NetBSD? You need to use CMake.
+* https://github.com/libusb/hidapi/pull/780#issuecomment-4319204754
+
+Something like the following.
+```
+cmake .. -D HIDAPI_BUILD_HIDTEST=1  -D CMAKE_C_FLAGS=-I/usr/pkg/include -D CMAKE_EXE_LINKER_FLAGS=-R/usr/pkg/lib -DCMAKE_INSTALL_PREFIX=/usr/pkg
+```
+
 # Links to platform specific HID information
 
 Windows HID Transport
