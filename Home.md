@@ -66,18 +66,18 @@ https://github.com/tonyrog/hid
 
 # FAQ
 
-hidapi is not thread-safe in general. How to use hidapi in multithreaded application?
+1) hidapi is not thread-safe in general. How to use hidapi in multithreaded application?
 * [Multi‐threading Notes](https://github.com/libusb/hidapi/wiki/Multi%E2%80%90threading-Notes)
 
-How to use hidapi with unrooted Android devices
+2) How to use hidapi with unrooted Android devices
 * https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
 
-HIDAPI Windows backend limitation
+3) HIDAPI Windows backend limitation
 * https://github.com/libusb/hidapi/discussions/255#discussioncomment-529198
 
 WinAPI requires that the buffer passed to WriteFile (underlying implementation of hid_write) is large-enugh to hold the largest report (the size of larger report is reported by WinAPI as well, and used by hidapi). And, apparently, it doesn't return how many actual bytes are sent to the device.
 
-How to build hidapi under NetBSD? You need to use CMake.
+4) How to build hidapi under NetBSD? You need to use CMake.
 * https://github.com/libusb/hidapi/pull/780#issuecomment-4319204754
 
 Something like the following.
@@ -87,13 +87,13 @@ cmake .. -D HIDAPI_BUILD_HIDTEST=1  -D CMAKE_C_FLAGS=-I/usr/pkg/include -D CMAKE
 
 # Links to platform specific HID information
 
-Windows HID Transport
+1) Windows HID Transport
 
 https://learn.microsoft.com/en-us/windows-hardware/drivers/hid/hid-transports
 
 https://github.com/MicrosoftDocs/windows-driver-docs/blob/staging/windows-driver-docs-pr/hid/hid-transports.md
 
-Linux HID transport and hidraw
+2) Linux HID transport and hidraw
 
 https://github.com/torvalds/linux/blob/master/Documentation/hid/hid-transport.rst
 
