@@ -72,10 +72,8 @@ https://github.com/tonyrog/hid
 2) How to use hidapi with unrooted Android devices
 * https://github.com/libusb/hidapi/issues/178#issuecomment-931252311
 
-3) HIDAPI Windows backend limitation
-* https://github.com/libusb/hidapi/discussions/255#discussioncomment-529198
-
-WinAPI requires that the buffer passed to WriteFile (underlying implementation of hid_write) is large-enugh to hold the largest report (the size of larger report is reported by WinAPI as well, and used by hidapi). And, apparently, it doesn't return how many actual bytes are sent to the device.
+3) Platform-specific behaviors and limitations (Windows backend, Bluetooth, etc.)
+* See [Known Issues](https://github.com/libusb/hidapi/wiki/Known-Issues).
 
 4) How to build hidapi under NetBSD? You need to use CMake.
 * https://github.com/libusb/hidapi/pull/780#issuecomment-4319204754
