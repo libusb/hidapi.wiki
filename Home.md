@@ -32,6 +32,8 @@ Only device with <code>uhid</code> driver are supported, using uhid backend. Usi
 
 ## Android [status: EXPERIMENTAL]
 
+As of now, hidraw backend may not work. You may want to try libusb backend.
+
 
 # HIDAPI versioning
 
