@@ -4,27 +4,33 @@ For cross platform communication with HID devices, *libusb* project recommends [
 
 # Supported Environments
 
-* Linux [status: Stable]
-** Any modern Linux system with either <code>hidraw</code> or <code>libusb-1.0</code>. Take note hidraw will support different transport like USB and Bluetooth.
+## Linux [status: Stable]
 
-* macOS / Mac OS X  [status: Stable]
-** Any modern version of macOS (PowerPC or x86 either in 32 and 64 bits or Apple Silicon)
-** Note: the device should be be bound to the kernel HID driver.
+### Any modern Linux system with either <code>hidraw</code> or <code>libusb-1.0</code>. Take note hidraw will support different transport like USB and Bluetooth.
 
-* Windows  [status: Stable]
-Windows 7 and later, USB HID device, Bluetooth/BLE HID device, I2C HID device, etc
+## macOS / Mac OS X  [status: Stable]
 
-* FreeBSD  [status: Stable]
-** Only device with <code>ugen</code> driver are supported, using libusb backend
-** hidapi PR #730 will add hidraw backend.
+### Any modern version of macOS (PowerPC or x86 either in 32 and 64 bits or Apple Silicon)
+### Note: the device should be be bound to the kernel HID driver.
 
-* OpenBSD [status: EXPERIMENTAL]
-** Only device with <code>ugen</code> driver are supported, using libusb backend
+## Windows  [status: Stable]
 
-* NetBSD [status: EXPERIMENTAL]
-** Only device with <code>uhid</code> driver are supported, using uhid backend. Using libusb backend may be possible as well but you may need to rebuild the kernel.
+### Windows 7 and later, USB HID device, Bluetooth/BLE HID device, I2C HID device, etc
 
-* Android [status: EXPERIMENTAL]
+## FreeBSD  [status: Stable]
+
+### Only device with <code>ugen</code> driver are supported, using libusb backend
+### hidapi PR #730 will add hidraw backend.
+
+## OpenBSD [status: EXPERIMENTAL]
+
+### Only device with <code>ugen</code> driver are supported, using libusb backend
+
+## NetBSD [status: EXPERIMENTAL]
+
+### Only device with <code>uhid</code> driver are supported, using uhid backend. Using libusb backend may be possible as well but you may need to rebuild the kernel.
+
+## Android [status: EXPERIMENTAL]
 
 
 # HIDAPI versioning
