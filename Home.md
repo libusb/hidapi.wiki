@@ -2,6 +2,31 @@
 
 For cross platform communication with HID devices, *libusb* project recommends [HIDAPI](https://github.com/libusb/hidapi).
 
+# Supported Environments
+
+* Linux &#91;'''status''': Stable&#93;
+** Any modern Linux system with either <code>hidraw</code> or <code>libusb-1.0</code>. Take note hidraw will support different transport like USB and Bluetooth.
+
+* macOS / Mac OS X &#91;'''status''': Stable&#93;
+** Any modern version of macOS (PowerPC or x86 either in 32 and 64 bits or Apple Silicon)
+** Note: the device should be be bound to the kernel HID driver.
+
+* [[Windows]] &#91;'''status''': Stable&#93;
+Windows 7 and later, USB HID device, Bluetooth/BLE HID device, I2C HID device, etc
+
+* FreeBSD &#91;'''status''': Stable&#93;
+** Only device with <code>ugen</code> driver are supported, using libusb backend
+** hidapi PR #730 will add hidraw backend.
+
+* OpenBSD &#91;'''status''': EXPERIMENTAL&#93;
+** Only device with <code>ugen</code> driver are supported, using libusb backend
+
+* NetBSD &#91;'''status''': EXPERIMENTAL&#93;
+** Only device with <code>uhid</code> driver are supported, using libusb backend
+
+* '''[[Android|Android]]''' -- &#91;'''status''': EXPERIMENTAL&#93; 
+
+
 # HIDAPI versioning
 
 HIDAPI follows (at least tries to) the [Semantic Versioning](https://semver.org/) scheme. Even though we're still at version _*0*.x.y_ - we're doing our best to keep backward compatibility across releases.
