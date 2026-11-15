@@ -19,8 +19,9 @@ Windows 7 and later, USB HID device, Bluetooth/BLE HID device, I2C HID device, e
 
 ## FreeBSD  [status: Stable]
 
-Only device with <code>ugen</code> driver are supported, using libusb backend.
-hidapi PR #730 will add hidraw backend.
+Since HIDAPI 0.16.0, FreeBSD supports both a native hidraw backend and the libusb backend.
+The native backend accesses devices through the kernel's hidraw interface; the libusb
+backend accesses USB devices through the ugen driver.
 
 ## OpenBSD [status: EXPERIMENTAL]
 
